@@ -1,4 +1,4 @@
-namespace LastroApp.Domain.En
+namespace LastroApp.Domain.Enums
 {
     public enum StatusPayment{
     Received,    

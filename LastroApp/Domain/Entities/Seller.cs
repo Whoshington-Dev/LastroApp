@@ -1,4 +1,4 @@
-using LastroApp.Domain.En;
+using LastroApp.Domain.Enums;
 using LastroApp.Domain.Enums;
 
 namespace LastroApp.Domain.Entities{
@@ -19,14 +19,13 @@ namespace LastroApp.Domain.Entities{
             CNPJ = cnpj;
             SellerStatus = SellerStatus;
             CreatedAt = createAt;
-
-            
         }
         public static Seller Create(
             string name, 
             string cnpj, 
             SellerStatus sellerStatus, 
-            DateTime createAt)
+            DateTime createAt
+            )
         {   
             ValidateName(name);
             ValidateCnpj(cnpj);
